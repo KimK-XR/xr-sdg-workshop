@@ -1,0 +1,160 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;title&gt;XR CSR Workshop: SDG Interactive Grid&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body { font-family: Arial, sans-serif; background: #fafafa; color: #333; margin: 0; padding: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>h1 { text-align: center; color: #003366; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1200px; margin: auto; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-card { perspective: 1000px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-inner { position: relative; width: 100%; height: 360px; transition: transform 0.6s; transform-style: preserve-3d; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-card:hover .flip-inner { transform: rotateY(180deg); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-front, .flip-back {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; width: 100%; height: 100%; border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 2px 6px rgba(0,0,0,0.2); backface-visibility: hidden; padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-front { background: #fff; text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-back { background: #003366; color: #fff; transform: rotateY(180deg); text-align: left; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flip-front img { width: 80px; margin-bottom: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>button.vote { margin-top: 15px; background: #ffcc00; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>button.vote:hover { background: #ff9900; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#vote-results { margin-top: 30px; text-align: center; font-weight: bold; color: #003366; }</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;🌍 XR CSR Workshop: Choose the SDGs that Inspire You&lt;/h1&gt;</p>
+<p class="p1">&lt;p style="text-align:center;"&gt;Hover to see XR’s contributions. Click "Vote" to register your choice.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="grid"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 5 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-05.jpg" alt="SDG 5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 5: Gender Equality&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Gender equality drives innovation, collaboration, and growth.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;DEI Committee launching in 2025 to drive measurable initiatives&lt;/li&gt;&lt;li&gt;ERGs to strengthen inclusion and support underrepresented voices&lt;/li&gt;&lt;li&gt;Local CSR initiatives prioritizing underrepresented communities&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 5')"&gt;Vote for SDG 5&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 7 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-07.jpg" alt="SDG 7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 7: Affordable &amp; Clean Energy&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Clean energy reduces emissions and supports our climate commitments.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;Storage optimization reducing energy demand&lt;/li&gt;&lt;li&gt;Partnership with 51 to Carbon Zero to cut energy-related emissions&lt;/li&gt;&lt;li&gt;Renewable sourcing: AWS regions, RECs, PPAs&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 7')"&gt;Vote for SDG 7&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 8 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-08.jpg" alt="SDG 8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 8: Decent Work &amp; Economic Growth&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Empowering employees drives performance and sustainable growth.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;Strong workplace policies ensuring safety, fairness, and equity&lt;/li&gt;&lt;li&gt;Global CSR program empowering local offices&lt;/li&gt;&lt;li&gt;Employee development programs supporting growth&lt;/li&gt;&lt;li&gt;Innovative storage models turning cost centers into revenue opportunities&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 8')"&gt;Vote for SDG 8&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 9 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-09.jpg" alt="SDG 9"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 9: Industry, Innovation &amp; Infrastructure&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Sustainable infrastructure fuels both growth and environmental progress.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;Sustainable Asset Lifecycle project modernizing infrastructure&lt;/li&gt;&lt;li&gt;AI-powered cleanup and efficiency tools reducing digital waste&lt;/li&gt;&lt;li&gt;Pioneering client solutions blending creativity with sustainability&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 9')"&gt;Vote for SDG 9&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 10 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-10.jpg" alt="SDG 10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 10: Reduced Inequalities&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Reducing inequalities strengthens communities and our workforce.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;Global DEI programs with measurable goals&lt;/li&gt;&lt;li&gt;CSR activation addressing inequities in local communities&lt;/li&gt;&lt;li&gt;Commitment to equitable access to opportunities globally&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 10')"&gt;Vote for SDG 10&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 12 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-12.jpg" alt="SDG 12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 12: Responsible Consumption &amp; Production&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Responsible production reduces waste, saves resources, and protects the planet.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;Storage optimization reducing digital waste by 40%&lt;/li&gt;&lt;li&gt;Supplier sustainability standards aligned with EcoVadis&lt;/li&gt;&lt;li&gt;Exploring hardware recycling and sustainable procurement initiatives&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 12')"&gt;Vote for SDG 12&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SDG 13 --&gt;</p>
+<p class="p1">&lt;div class="flip-card"&gt;&lt;div class="flip-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-front"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-13.jpg" alt="SDG 13"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;SDG 13: Climate Action&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Climate change is a global challenge—and a business imperative.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flip-back"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;XR Contribution&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;&lt;li&gt;Committing to Science-Based Targets (SBTi) in 2025&lt;/li&gt;&lt;li&gt;Cutting emissions through storage efficiency and e-waste reduction&lt;/li&gt;&lt;li&gt;Engaging suppliers to reduce value chain emissions&lt;/li&gt;&lt;li&gt;Disclosing progress through CDP and EcoVadis&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="vote" onclick="vote('SDG 13')"&gt;Vote for SDG 13&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="vote-results"&gt;No votes yet.&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">let votes = {};</p>
+<p class="p1">function vote(sdg) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>votes[sdg] = (votes[sdg] || 0) + 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('vote-results').innerHTML =</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'Votes so far: ' + Object.entries(votes).map(([k,v]) =&gt; `${k}: ${v}`).join(', ');</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
